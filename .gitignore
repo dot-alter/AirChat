@@ -1,0 +1,23 @@
+# Resultados de la compilación
+[Oo]bj/
+[Bb]in/
+
+# Archivos de configuración de usuario y carpetas de IDE
+.vs/
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+*.user
+*.userosscache
+*.sln.docstates
+
+# Archivos temporales y cachés
+*.suo
+*.cache
+*.tmp
+*.log
+
+# Entornos Mac/Linux (por si acaso)
+.DS_Store
+Thumbs.db
